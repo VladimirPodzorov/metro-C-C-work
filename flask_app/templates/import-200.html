@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>File upload 200</title>
+</head>
+<body>
+<a href="/">Назад</a>
+<h1>произошел успех</h1>
+<br>
+<p><b>Письма:</b></p>
+<div><h4>Тело письма:</h4></div>
+<div>Добрый день, коллеги. <br>Просьба прислать согласование СМ на сток-реквест свыше 50 тыс.руб. ниже.</div>
+<ul>
+    {% for item in context %}
+    <br>
+    <p>-------------------------------------------------------------------------------</p>
+    {% for i in item %}
+    <li>{{ i }}</li>
+    {% endfor %}
+    {% endfor %}
+</ul>
+<a href="/">Назад</a>
+</body>
+</html>

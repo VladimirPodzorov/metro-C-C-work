@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quota</title>
+</head>
+<body style="background-color: lightgreen;">
+<div><a href="/">Вернуться на главную</a></div>
+
+<form method="post" enctype="multipart/form-data">
+    <br><br>
+    <label for="art_sub">Сабсиси:</label>
+    <input type="text" id="art_sub" name="art_sub" required>
+    <br><br>
+    <label for="quota_qty">Квота, штуки:</label>
+    <input type="text" id="quota_qty" name="quota_qty" required>
+    <div><p><button style="height: 100px" type="submit">СОЗДАТЬ ЗАГРУЗОЧНЫЙ ФАЙЛ</button></p></div>
+    <br>
+    <br>
+    <div>
+        <p>Путь до файла: <a href="{{ context }}">{{ context }}</a></p>
+    </div>
+</form>
+</body>
+</html>

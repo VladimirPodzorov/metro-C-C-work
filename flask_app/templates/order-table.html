@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Table</title>
+    <style>
+        table {
+          width: 50%;
+          border-top: 7px solid rgb(43, 129, 17);
+          border-collapse: collapse;
+          text-align: center;
+          margin-bottom: 20px;
+          border: 1px solid #dddddd;
+        }
+
+        td {
+          text-align: left;
+            padding: 10px;
+            border: 3px solid rgb(43, 129, 17);
+        }
+         th {
+          text-align: center;
+          padding: 10px;
+            border: 3px solid rgb(43, 129, 17);
+         }
+    </style>
+</head>
+<body>
+<div><h1>Your order table is here</h1></div>
+<br>
+<div>
+    <table>
+    <tr>
+        <th>Номер оригинального  поставщика</th>
+        <th>Название поставщика </th>
+        <th>Платформа</th>
+        <th>СМА</th>
+        <th>art_no</th>
+        <th>art_name</th>
+        <th>Кол-во заказа, кор</th>
+        <th>Дата поставки на РЦ</th>
+    </tr>
+    {% for order in context %}
+        <tr>
+            <td>{{order.suppl_no}}</td>
+            <td>{{order.suppl_name}}</td>
+            <td>{{order.platform}}</td>
+            <td>{{order.cma}}</td>
+            <td>{{order.art_no}}</td>
+            <td>{{order.art_name}}</td>
+            <td>{{order.qty_box}}</td>
+            <td>{{order.date_on_rc}}</td>
+        </tr>
+    {% endfor %}
+    </table>
+</div>
+<br>
+<br>
+<div><a href="/">Назад</a></div>
+</body>
+</html>
