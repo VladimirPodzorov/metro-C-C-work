@@ -201,9 +201,9 @@ def reading_manual_csv(file_path: str):
                     check_dict[row["*LFD_NR"]] += 1
         duble = [(key, value) for key, value in check_dict.items() if value > 1]
         log.warning(msg=f"Дубликаты: {duble}")
-        message = "Дубликаты: 0"
-        if duble:
-            message = f"Дубликаты: {duble}"
+        approve = [elem[0] for elem in data].count("APPROVE")
+        reject = [elem[0] for elem in data].count("REJECT")
+        message = f"Дубликаты: {len(duble)} | APPROVE - {approve} | REJECT - {reject}"
         return data, message
 
 
